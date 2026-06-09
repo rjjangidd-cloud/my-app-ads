@@ -1,0 +1,9 @@
+# app-ads.txt file
+# Replace YOUR_PUBLISHER_ID with your AdMob publisher ID
+
+google.com, pub-5666752555116492, DIRECT, f08c47fec0942fa0
+
+
+# Add other ad networks if used below:
+# example:
+# unity.com, 1234567, DIRECT, 9876543210abcdef
